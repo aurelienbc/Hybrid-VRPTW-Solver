@@ -1,0 +1,26 @@
+# --- Compilation C++ ---
+build/
+*.exe
+*.obj
+*.o
+*.pyd
+*.so
+*.dll
+bin/
+lib/
+
+# --- Python ---
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+*.py
+
+# --- IDE & Système ---
+.vscode/
+.idea/
+.DS_Store
+
+# --- Environnements virtuels ---
+env/
+venv/
+.env

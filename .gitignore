@@ -1,4 +1,4 @@
-# --- Compilation C++ ---
+# --- C++ Build ---
 build/
 *.exe
 *.obj
@@ -13,14 +13,15 @@ lib/
 __pycache__/
 *.pyc
 .ipynb_checkpoints/
-*.py
+.pytest_cache/
 
-# --- IDE & Système ---
+# --- IDE & OS ---
 .vscode/
 .idea/
 .DS_Store
 
-# --- Environnements virtuels ---
+# --- Virtual Environments ---
 env/
 venv/
+.venv/
 .env
